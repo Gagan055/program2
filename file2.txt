@@ -1,0 +1,10 @@
+subject :data structure
+internal marks :28
+external marks :65
+total:93
+
+subject :dbms
+internal marks : 25
+external marks :60
+total:85
+

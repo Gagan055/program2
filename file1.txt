@@ -1,0 +1,5 @@
+name : hemanth
+usn : 4mh23cd025
+department: computer science
+semister : 6
+college: maharaja institute of technolog

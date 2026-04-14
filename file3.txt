@@ -1,0 +1,5 @@
+project totlw : student performance prediction system
+technology:python,machine learning
+tools:flask,sqlite,git
+discription:this project predicts student performance based on attendence and marks
+
